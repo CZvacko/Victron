@@ -278,7 +278,7 @@
         "wires": [
             [
                 "ee1b84120e6686df",
-                "63edc4b6f55cbffb"
+                "53cf14c9c18d1ad8"
             ]
         ]
     },
@@ -569,7 +569,7 @@
         "wires": [
             [
                 "40f32a2b5f423eb0",
-                "190ceb811471a91c"
+                "779c966a5397c406"
             ]
         ]
     },
@@ -626,7 +626,7 @@
         "wires": [
             [
                 "40f32a2b5f423eb0",
-                "9f39814164a9eebf"
+                "cc88e7a6358c9166"
             ]
         ]
     },
@@ -740,7 +740,7 @@
         "name": "VRM notification",
         "severity": 2,
         "app": "Multiplus switch mode",
-        "x": 1160,
+        "x": 1280,
         "y": 540,
         "wires": [
             []
@@ -760,7 +760,7 @@
                 "tot": "str"
             }
         ],
-        "x": 970,
+        "x": 1090,
         "y": 500,
         "wires": [
             [
@@ -782,7 +782,7 @@
                 "tot": "str"
             }
         ],
-        "x": 970,
+        "x": 1090,
         "y": 580,
         "wires": [
             [
@@ -1045,26 +1045,6 @@
         ]
     },
     {
-        "id": "63edc4b6f55cbffb",
-        "type": "rbe",
-        "z": "ee316a5134bafa11",
-        "name": "",
-        "func": "rbe",
-        "gap": "",
-        "start": "",
-        "inout": "out",
-        "septopics": true,
-        "property": "payload",
-        "topi": "topic",
-        "x": 690,
-        "y": 280,
-        "wires": [
-            [
-                "53cf14c9c18d1ad8"
-            ]
-        ]
-    },
-    {
         "id": "53cf14c9c18d1ad8",
         "type": "link out",
         "z": "ee316a5134bafa11",
@@ -1094,11 +1074,61 @@
         ]
     },
     {
-        "id": "67d030f7e6be6580",
+        "id": "cc88e7a6358c9166",
+        "type": "rbe",
+        "z": "ee316a5134bafa11",
+        "name": "",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": true,
+        "property": "payload",
+        "topi": "topic",
+        "x": 930,
+        "y": 500,
+        "wires": [
+            [
+                "9f39814164a9eebf"
+            ]
+        ]
+    },
+    {
+        "id": "779c966a5397c406",
+        "type": "rbe",
+        "z": "ee316a5134bafa11",
+        "name": "",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": true,
+        "property": "payload",
+        "topi": "topic",
+        "x": 930,
+        "y": 580,
+        "wires": [
+            [
+                "190ceb811471a91c"
+            ]
+        ]
+    },
+    {
+        "id": "6b67bd7d565bc6e4",
+        "type": "comment",
+        "z": "ee316a5134bafa11",
+        "name": "",
+        "info": "Don't put the filter here! \n\nAfter a Cerbo FW update or reboot, the Multiplus state may not be in sync with the requested Multiplus switch mode (after the first payload). The second payload will then fix it, but if a filter exists, it will block the second (same) payload.",
+        "x": 700,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "5374354934160aa1",
         "type": "global-config",
         "env": [],
         "modules": {
-            "@victronenergy/node-red-contrib-victron": "1.7.27",
+            "@victronenergy/node-red-contrib-victron": "1.7.29",
             "node-red-contrib-interactive-inject": "1.2.2",
             "node-red-contrib-threshold-hysteresis": "1.0.0"
         }
